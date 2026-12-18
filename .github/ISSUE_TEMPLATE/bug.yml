@@ -1,0 +1,82 @@
+name: "Bug report / Rapport de bogue"
+description: "Report something that does not work as documented. Not for security vulnerabilities. / Signaler quelque chose qui ne fonctionne pas comme documenté. Pas pour les vulnérabilités de sécurité."
+title: "[Bug / Bogue] "
+labels:
+  - "bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Before you file / Avant de soumettre
+
+        Search existing issues first, and check the repository status label
+        (design, prototype, beta, stable): a prototype may not do this yet.
+
+        **Do not file security vulnerabilities here.** Report them privately
+        to security@maplespike.ca, as described in `SECURITY.md`.
+
+        Use synthetic data only. Never paste secrets, credentials, personal
+        data, or production data into an issue.
+
+        Cherchez d'abord dans les tickets existants et vérifiez l'étiquette
+        d'état du dépôt. **Ne soumettez pas de vulnérabilités de sécurité
+        ici.** Signalez-les en privé à security@maplespike.ca. Utilisez des
+        données synthétiques seulement.
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Summary / Résumé"
+      description: "What happened, in a few sentences. / Ce qui s'est passé, en quelques phrases."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behaviour / Comportement attendu"
+      description: "What you expected instead, and where that expectation comes from (documentation, previous version, reasonable assumption). / Ce que vous attendiez, et d'où vient cette attente."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to reproduce / Étapes pour reproduire"
+      description: "Minimal steps, commands, or a small synthetic example. / Étapes minimales, commandes ou petit exemple synthétique."
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version or commit / Version ou commit"
+      description: "The release, version, or commit SHA you tested. / La version ou le commit testé."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Environment / Environnement"
+      description: "Operating system, runtime versions, browser if relevant. No personal data. / Système d'exploitation, versions, navigateur si pertinent. Aucune donnée personnelle."
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs or error output / Journaux ou erreurs"
+      description: "Relevant excerpts only, with secrets and personal data removed. / Extraits pertinents seulement, secrets et données personnelles retirés."
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: "Confirmations / Confirmations"
+      options:
+        - label: "I searched existing issues and did not find this bug already tracked. / J'ai cherché dans les tickets existants."
+          required: true
+        - label: "This is not a security vulnerability, or I have reported it privately to security@maplespike.ca instead. / Ce n'est pas une vulnérabilité de sécurité, ou je l'ai signalée en privé."
+          required: true
+        - label: "Everything in this report uses synthetic data, with no secrets or personal data. / Tout utilise des données synthétiques, sans secrets ni données personnelles."
+          required: true

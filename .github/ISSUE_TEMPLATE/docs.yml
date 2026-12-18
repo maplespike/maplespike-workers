@@ -1,0 +1,61 @@
+name: "Documentation / Documentation"
+description: "Report unclear, wrong, missing, or untranslated documentation. / Signaler une documentation floue, fausse, manquante ou non traduite."
+title: "[Docs / Documentation] "
+labels:
+  - "documentation"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Documentation issues / Problèmes de documentation
+
+        Wrong documentation is a bug with good manners. Tell us where it
+        misled you. English and French reports are both welcome, and a
+        report that the two languages disagree is especially valuable.
+
+        Une documentation fausse est un bogue poli. Dites-nous où elle vous
+        a induit en erreur. Les rapports en anglais et en français sont
+        bienvenus, et un rapport que les deux langues se contredisent est
+        particulièrement utile.
+  - type: input
+    id: location
+    attributes:
+      label: "Page or file / Page ou fichier"
+      description: "URL, file path, or section heading where the problem is. / URL, chemin de fichier ou titre de section où se trouve le problème."
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Kind of problem / Type de problème"
+      options:
+        - "Wrong or outdated / Faux ou périmé"
+        - "Unclear or confusing / Flou ou confus"
+        - "Missing entirely / Manquant"
+        - "English and French disagree / L'anglais et le français se contredisent"
+        - "Translation missing or poor / Traduction manquante ou faible"
+        - "Broken link or example / Lien ou exemple brisé"
+        - "Status claim does not match reality / L'affirmation d'état ne correspond pas à la réalité"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: "What it says now / Ce que ça dit maintenant"
+      description: "Quote or summarise the current text. / Citez ou résumez le texte actuel."
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: "What it should say / Ce que ça devrait dire"
+      description: "The correction, if you know it, with evidence where the claim is factual. If you do not know, say what question the page failed to answer. / La correction, si vous la connaissez, avec des preuves lorsque l'affirmation est factuelle."
+    validations:
+      required: false
+  - type: checkboxes
+    id: offer
+    attributes:
+      label: "Offer to help / Offre d'aide"
+      options:
+        - label: "I can open a pull request for this, in English, French, or both. / Je peux ouvrir une demande de tirage pour ceci, en anglais, en français ou les deux."
+          required: false
