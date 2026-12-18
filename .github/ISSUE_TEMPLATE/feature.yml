@@ -1,0 +1,68 @@
+name: "Feature request / Demande de fonctionnalité"
+description: "Propose a new capability or an improvement. / Proposer une nouvelle capacité ou une amélioration."
+title: "[Feature / Fonctionnalité] "
+labels:
+  - "enhancement"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Before you file / Avant de soumettre
+
+        Search existing issues first. Describe the problem before the
+        solution: a clear problem statement lets maintainers consider
+        smaller or safer ways to solve it. Check the repository status
+        label, because a design-stage project may accept ideas it cannot
+        build yet, and will say so plainly.
+
+        Cherchez d'abord dans les tickets existants. Décrivez le problème
+        avant la solution. Vérifiez l'étiquette d'état du dépôt : un projet
+        en conception peut accepter des idées qu'il ne peut pas encore
+        construire, et le dira clairement.
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem / Problème"
+      description: "Who has this problem, in what situation, and what happens today without this feature. / Qui a ce problème, dans quelle situation, et ce qui se passe aujourd'hui sans cette fonctionnalité."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed solution / Solution proposée"
+      description: "What you propose, at the level of behaviour rather than implementation detail where possible. / Ce que vous proposez, au niveau du comportement plutôt que des détails de mise en oeuvre lorsque possible."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives considered / Solutions envisagées"
+      description: "Other approaches, including doing nothing, and why they fall short. / D'autres approches, y compris ne rien faire, et pourquoi elles ne suffisent pas."
+    validations:
+      required: false
+  - type: dropdown
+    id: scope
+    attributes:
+      label: "Scope guess / Estimation de portée"
+      description: "Your honest guess. This is triage help, not a commitment by anyone. / Votre estimation honnête. C'est une aide au triage, pas un engagement."
+      options:
+        - "Small: documentation or a contained change / Petit : documentation ou changement contenu"
+        - "Medium: new behaviour in one component / Moyen : nouveau comportement dans un composant"
+        - "Large: new component, interface change, or migration / Grand : nouveau composant, changement d'interface ou migration"
+        - "Unsure / Incertain"
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy and data / Vie privée et données"
+      options:
+        - label: "This proposal collects no new personal data, or the proposal above states what would be collected, why, where it would be stored, and how it would be deleted. / Cette proposition ne recueille aucune nouvelle donnée personnelle, ou elle dit quoi, pourquoi, où et comment ce serait supprimé."
+          required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: "Your involvement / Votre participation"
+      description: "Are you offering to build this, test it, write documentation in English or French, or only proposing it? All are welcome; honesty helps planning. / Offrez-vous de le construire, le tester, écrire la documentation, ou seulement de le proposer?"
+    validations:
+      required: false

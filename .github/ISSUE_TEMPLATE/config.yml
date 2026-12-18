@@ -1,0 +1,27 @@
+# Issue template chooser configuration / Configuration du choix de modèle
+#
+# Blank issues stay enabled so a report that fits no form is not forced
+# into the wrong one. Repositories that prefer form-only intake may set
+# blank_issues_enabled to false in their own copy.
+#
+# Les tickets vierges restent activés pour qu'un rapport qui ne correspond
+# à aucun formulaire ne soit pas forcé dans le mauvais. Les dépôts qui
+# préfèrent les formulaires seulement peuvent mettre blank_issues_enabled
+# à false dans leur propre copie.
+#
+# Only confirmed routes are listed. There is no support mailbox and no
+# conduct mailbox, so none is named here. The support and security links
+# point at this organisation's .github repository; verify they resolve
+# after that repository is published.
+
+blank_issues_enabled: true
+contact_links:
+  - name: "Security vulnerability: report privately / Vulnérabilité de sécurité : signaler en privé"
+    url: "mailto:security@maplespike.ca"
+    about: "Do not open a public issue for a vulnerability. Email security@maplespike.ca as described in SECURITY.md. / N'ouvrez pas de ticket public pour une vulnérabilité. Écrivez à security@maplespike.ca."
+  - name: "Support expectations / Attentes de soutien"
+    url: "https://github.com/maplespike/.github/blob/main/SUPPORT.md"
+    about: "How support works here: best effort, no response-time promise, questions in English or French. / Comment le soutien fonctionne ici : au mieux des efforts, aucun délai promis, questions en anglais ou en français."
+  - name: "Contributing guide / Guide de contribution"
+    url: "https://github.com/maplespike/.github/blob/main/CONTRIBUTING.md"
+    about: "DCO sign-off, language rules, and review expectations before you open a pull request. / Signature DCO, règles de langue et attentes de révision avant d'ouvrir une demande de tirage."
