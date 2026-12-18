@@ -1,14 +1,37 @@
 # Contributing / Contribuer
 
-Thank you for considering a contribution to MapleSpike. This document is
-the organisation default. A repository may add its own `CONTRIBUTING.md`
-with project-specific setup; where the two differ, the repository version
-governs for that repository.
+## Licence status: proprietary, not open source / État de la licence : propriétaire, pas en source ouverte
 
-Merci d'envisager une contribution à MapleSpike. Ce document est la valeur
-par défaut de l'organisation. Un dépôt peut ajouter son propre
-`CONTRIBUTING.md` avec l'installation propre au projet; en cas de
-différence, la version du dépôt s'applique à ce dépôt.
+This repository is proprietary. The `LICENSE` file grants no licence to
+use, copy, modify, or distribute this software, and `api/package.json`
+agrees (`UNLICENSED`). Public visibility is for transparency only. It does
+not make this project open source.
+
+External code contributions are not invited or accepted at this time,
+unless a maintainer invites a specific contribution in writing first. The
+process sections below apply to maintainers and to invited contributors
+only. Bug reports and security reports are still welcome: use the issue
+templates for bugs, and follow `SECURITY.md` for vulnerabilities. Do not
+submit code, translations, or documentation expecting it to be merged
+without that prior written invitation, because there is no open licence
+under which MapleSpike could accept it.
+
+Ce dépôt est propriétaire. Le fichier `LICENSE` n'accorde aucune licence
+d'utilisation, de copie, de modification ou de distribution de ce
+logiciel, et `api/package.json` concorde (`UNLICENSED`). La visibilité
+publique sert à la transparence seulement. Elle ne rend pas ce projet en
+source ouverte.
+
+Les contributions de code externes ne sont ni invitées ni acceptées pour
+le moment, sauf si une personne responsable invite d'abord une contribution
+précise par écrit. Les sections de processus ci-dessous s'appliquent aux
+personnes responsables et aux personnes contributrices invitées seulement.
+Les rapports de bogues et de sécurité restent bienvenus : utilisez les
+modèles de tickets pour les bogues et suivez `SECURITY.md` pour les
+vulnérabilités. Ne soumettez pas de code, de traductions ou de
+documentation en vous attendant à une fusion sans cette invitation écrite
+préalable, car il n'existe aucune licence ouverte sous laquelle MapleSpike
+pourrait l'accepter.
 
 ## Before you start / Avant de commencer
 
@@ -63,15 +86,18 @@ une adresse courriel joignable.
 
 ## Licence / Licence
 
-Each repository carries its own `LICENSE` file. Contributions are accepted
-under that repository's licence. If a repository has no `LICENSE` file,
-ask in an issue before contributing code, because the terms are not yet
-settled.
+This repository's `LICENSE` file is proprietary and grants no rights.
+Invited contributions, if any, are accepted only under terms agreed in
+writing with a maintainer before the work is submitted. Nothing in this
+document grants a licence, and no contribution is accepted under an open
+licence here.
 
-Chaque dépôt porte son propre fichier `LICENSE`. Les contributions sont
-acceptées sous la licence de ce dépôt. Si un dépôt n'a pas de fichier
-`LICENSE`, demandez dans un ticket avant de contribuer du code, car les
-conditions ne sont pas encore établies.
+Le fichier `LICENSE` de ce dépôt est propriétaire et n'accorde aucun
+droit. Les contributions invitées, s'il y en a, sont acceptées seulement
+selon des conditions convenues par écrit avec une personne responsable
+avant la soumission du travail. Rien dans ce document n'accorde de
+licence, et aucune contribution n'est acceptée sous une licence ouverte
+ici.
 
 ## Making a change / Apporter un changement
 
