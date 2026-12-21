@@ -1,0 +1,32 @@
+# MapleSpike default CODEOWNERS / CODEOWNERS par défaut de MapleSpike
+#
+# This file lives in the organisation .github repository. CODEOWNERS does
+# not propagate to other repositories: copy it into each repository as
+# .github/CODEOWNERS and adjust owners there.
+#
+# The sole owner below is the current maintainer handle. Replace it with a
+# maintainer team handle only after that team exists and its members have
+# agreed to own reviews. Do not add a team handle that has not been
+# confirmed, because a wrong owner silently routes review requests nowhere.
+#
+# Ce fichier vit dans le dépôt .github de l'organisation. CODEOWNERS ne se
+# propage pas aux autres dépôts : copiez-le dans chaque dépôt comme
+# .github/CODEOWNERS et ajustez les propriétaires là-bas.
+
+# Default owner for everything / Propriétaire par défaut pour tout
+* @reverb256
+
+# Governance and policy files always get maintainer review.
+# Les fichiers de gouvernance et de politiques sont toujours révisés.
+/GOVERNANCE.md @reverb256
+/CODE_OF_CONDUCT.md @reverb256
+/SECURITY.md @reverb256
+/CONTRIBUTING.md @reverb256
+/SUPPORT.md @reverb256
+/profile/ @reverb256
+
+# Automation that runs with repository permissions.
+# Automatisation qui s'exécute avec les permissions du dépôt.
+/.github/workflows/ @reverb256
+/.github/dependabot.yml @reverb256
+/workflow-templates/ @reverb256

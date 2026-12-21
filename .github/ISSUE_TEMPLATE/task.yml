@@ -1,0 +1,61 @@
+name: "Task / Tâche"
+description: "Track a defined piece of work with a clear done condition. / Suivre un travail défini avec une condition de fin claire."
+title: "[Task / Tâche] "
+labels:
+  - "task"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Tasks / Tâches
+
+        A task is work that is already agreed in principle and needs
+        tracking: a chore, a migration step, a review, a cleanup. If the
+        work itself is still up for debate, use a feature request instead.
+        Every task needs a done condition a second person could verify.
+
+        Une tâche est un travail déjà convenu en principe qui doit être
+        suivi : corvée, étape de migration, révision, nettoyage. Si le
+        travail lui-même est encore à débattre, utilisez plutôt une demande
+        de fonctionnalité. Chaque tâche exige une condition de fin qu'une
+        deuxième personne peut vérifier.
+  - type: textarea
+    id: work
+    attributes:
+      label: "Work to do / Travail à faire"
+      description: "What needs doing, and why now. Link the issue or discussion that agreed it. / Ce qu'il faut faire, et pourquoi maintenant. Liez le ticket ou la discussion qui l'a convenu."
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: "Done condition / Condition de fin"
+      description: "How a second person verifies this is finished: a merged pull request, a passing check, a published page, a recorded decision. / Comment une deuxième personne vérifie que c'est terminé."
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: "Out of scope / Hors de portée"
+      description: "Related work this task deliberately does not include, so scope creep is visible. / Travail connexe que cette tâche n'inclut délibérément pas."
+    validations:
+      required: false
+  - type: dropdown
+    id: risk
+    attributes:
+      label: "Risk if done wrong / Risque si mal fait"
+      options:
+        - "Low: easily reverted, no user impact / Faible : facilement réversible, aucun impact"
+        - "Medium: user-visible, reversible with effort / Moyen : visible, réversible avec effort"
+        - "High: data, security, legal, or irreversible / Élevé : données, sécurité, juridique ou irréversible"
+    validations:
+      required: true
+  - type: checkboxes
+    id: gates
+    attributes:
+      label: "Gates / Barrières"
+      options:
+        - label: "This task needs no money, legal decision, or first contact with a new person, or that approval is linked above. / Cette tâche n'exige ni argent, ni décision juridique, ni premier contact, ou cette approbation est liée ci-dessus."
+          required: true
+        - label: "This task involves no secrets, personal data, or production data, or the handling is described above. / Cette tâche n'implique ni secrets, ni données personnelles, ni données de production, ou le traitement est décrit ci-dessus."
+          required: true
